@@ -12,6 +12,7 @@ BuildArch:      noarch
 BuildRequires:  make
 
 Provides:       regolith-compositor
+Conflicts:      regolith-compositor
 
 %description
 This package provides the regolith compositor init
@@ -28,8 +29,9 @@ script that executes nothing.
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 
 %files
+%dir /usr/share/regolith-compositor
 /usr/share/regolith-compositor/init
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 1.0.5-1
+* Sat Dec 05 2026 Joseph Moon <joemoonmeta@meta.com> - 1.0.5-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
