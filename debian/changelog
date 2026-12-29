@@ -1,3 +1,11 @@
+regolith-compositor-none (1.0.5-2) bionic; urgency=medium
+
+  [ rego-port-bot ]
+  * Rebuild with no source change: first release built for Fedora by Packit
+    from this repository (.packit.yaml added since 1.0.5-1)
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Sun, 27 Dec 2026 21:34:10 -0800
+
 regolith-compositor-none (1.0.5-1) bionic; urgency=medium
 
   [ rego-port-bot ]
